@@ -17,7 +17,7 @@ import {
   User, Phone, Target, Salad, Heart, Pill, FileText,
   ArrowLeft, Edit2, Save, X, Eye, EyeOff, Copy, Check,
   ClipboardList, UtensilsCrossed, Activity, KeyRound,
-  ChevronRight, Trash2, Plus, BookOpen, Flame, Clock,
+  Trash2, Plus, BookOpen, Flame, Clock,
   AlertTriangle, ChevronDown, ChevronUp, CheckCircle, XCircle, Droplets, Moon, Sun,
 } from 'lucide-react'
 
