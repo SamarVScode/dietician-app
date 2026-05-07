@@ -11,7 +11,7 @@ import { formatTime12h } from '../components/dietplan/mealUtils'
 import PageWrapper from '../components/layout/PageWrapper'
 import {
   ArrowLeft, Check, ChevronDown, ChevronUp,
-  AlertTriangle, Utensils, BookOpen, Clock, Flame, Plus, Droplets,
+  AlertTriangle, Utensils, BookOpen, Clock, Flame, Plus,
 } from 'lucide-react'
 import { generateWaterSchedule } from '../components/dietplan/mealUtils'
 import type { WaterSlot } from '../components/dietplan/mealUtils'
